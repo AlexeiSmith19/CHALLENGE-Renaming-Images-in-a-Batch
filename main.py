@@ -14,8 +14,11 @@ def main():
     print(filenames)
 
     # add challenge solution here
-    # ...
-
-    
+    counter = 1
+    for filename in filenames:
+     if filename.endswith('.png'):
+            new_name = f'tech{counter:02d}.png'
+            os.rename(filename, new_name)
+            counter += 1
 
 main()
